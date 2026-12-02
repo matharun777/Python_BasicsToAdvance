@@ -1,0 +1,6 @@
+f1=open("source.txt","r")
+f2=open("destination.txt","w")
+f3=f1.read()
+f2.write(f3)
+f2.close()
+f1.close()

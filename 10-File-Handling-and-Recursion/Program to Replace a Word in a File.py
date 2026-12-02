@@ -1,0 +1,6 @@
+f1=open("file.txt","r+")
+f2=f1.read()
+f2=f2.replace("error","issue")
+f2.seek(0)
+f1.write(f2)
+f1.close()

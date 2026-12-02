@@ -1,0 +1,7 @@
+f1=open("notes.txt","w")
+f1.write("I am Tharun")
+f1.write("I like football")
+f1.write("I hate niggers")
+f1.close()
+f2=open("notes.txt","r")
+print(f2.read())
